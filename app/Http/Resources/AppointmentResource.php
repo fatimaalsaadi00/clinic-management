@@ -19,6 +19,7 @@ class AppointmentResource extends JsonResource
             'appointment_at' => $this->appointment_at,
             'status'         => $this->status,
             'notes'          => $this->notes,
+            'reschedule_history' => $this->reschedule_history ?? [],
             'doctor'         => new DoctorResource($this->whenLoaded('doctor')),
             'patient'        => new PatientResource($this->whenLoaded('patient')),
             'created_at'     => $this->created_at?->toDateTimeString(),

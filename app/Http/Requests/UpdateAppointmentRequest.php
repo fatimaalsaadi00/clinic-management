@@ -26,9 +26,9 @@ class UpdateAppointmentRequest extends FormRequest
             'doctor_id'      => 'sometimes|required|exists:doctors,id',
             'patient_id'     => 'sometimes|required|exists:patients,id',
             'appointment_at' => 'sometimes|required|date',
-            'status'         => 'sometimes|string|in:pending,confirmed,cancelled,completed',
+            'status'         => 'sometimes|required|string|in:pending,confirmed,rejected,cancelled,completed',
             'notes'          => 'nullable|string',
-
         ];
     }
-}
+    }
+
